@@ -11,7 +11,6 @@ Estudo de caso acadêmico que simula o trabalho de suporte a vendas em proteçã
 | `Planilha de Conformidade.xlsx` | Requisitos da especificação, com as colunas Atende?, Como e Observação |
 | `Unifilar LT 138 kV.pdf` | Vão de LT 138 kV em barra principal e transferência, com o painel de proteção |
 | `Ajustes de distancia LT 138 kV.xlsx` | Zonas Z1 a Z4, verificações de carga e diagrama R-X Mho × quadrilateral |
-| `Resumo ETU-147.pdf` | Resumo dos requisitos da especificação usados no projeto |
 
 ## Escopo e premissas
 
