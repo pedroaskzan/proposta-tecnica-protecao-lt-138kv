@@ -3,6 +3,8 @@
 Estudo de caso acadêmico que simula o trabalho de suporte a vendas em proteção e controle. A partir da especificação técnica pública de uma distribuidora, o projeto responde aos requisitos item a item numa matriz de conformidade, propõe a arquitetura de proteção do vão de linha, desenha o unifilar e calcula os ajustes de distância.
 
 > **Aviso:** projeto acadêmico, sem vínculo com a Hitachi Energy nem com a Energisa. A especificação usada é um documento público, citado nas referências. Os parâmetros da linha e os ajustes são premissas didáticas, não de uma instalação real.
+>
+> **Uso de IA:** material feito com ajuda de IA (Claude, da Anthropic) na pesquisa, no resumo da especificação e nos cálculos. Todo o conteúdo foi revisado pelo autor.
 
 ## Conteúdo
 
